@@ -1,5 +1,5 @@
           MODULE=NVIDIA
-         VERSION=620.73.04
+         VERSION=620.85.02
           SOURCE=NVIDIA-Linux-x86_64-$VERSION-no-compat32.run
          SOURCE2=nvidia-settings-$VERSION.tar.bz2
          SOURCE3=nvidia-installer-$VERSION.tar.bz2
@@ -12,14 +12,14 @@ SOURCE_DIRECTORY=$BUILD_DIRECTORY/NVIDIA-Linux-x86_64-$VERSION-no-compat32
   SOURCE3_URL[1]=http://cgit.freedesktop.org/~aplattner/nvidia-installer/snapshot
   SOURCE4_URL[0]=$NVIDIA_URL/nvidia-xconfig
   SOURCE4_URL[1]=http://cgit.freedesktop.org/~aplattner/nvidia-xconfig/snapshot
-      SOURCE_VFY=sha256:91f162952fa1d7a4fbdcc7a1a3a0266dfa079007be43d7235e5a6896bf29172a
-     SOURCE2_VFY=sha256:091eced8d860e44b5721bf5a1878889b432471a10af8a524bf13d51a88377d99
-     SOURCE3_VFY=sha256:fd028c800496b230278e7ddef199be024b1d3cd210e2beed2f2c43a27c2017ed
-     SOURCE4_VFY=sha256:4fae569165a777eb64a2c605fd7536ab493f78cfb4a32889766f585b8b698bc1
+      SOURCE_VFY=sha256:71fb23fadfbfd219d6eab943fe1f8576605278ab88256bb4e4fdb2d34ef4a81e
+     SOURCE2_VFY=sha256:fa7b6105a5b807253adb64c3d4e016c49f8976a4af53e0533e7206566d39cd63
+     SOURCE3_VFY=sha256:aee4f48ffa2ac3392c2f183265af0830be209ecdf5bdff662c06b27065d40bb1
+     SOURCE4_VFY=sha256:e762340ba0eebbdeea501f9e18673533871ea9520fe214d2bb9c5755119cfb7e
         WEB_SITE=http://www.nvidia.com/
          LICENSE="proprietary"
          ENTERED=20030804
-         UPDATED=20261122
+         UPDATED=20261202
            SHORT="X11 NVIDIA binary driver for Geforce 6/7/8/9/GT2xx"
 
 cat << EOF
