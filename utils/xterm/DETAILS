@@ -1,12 +1,12 @@
           MODULE=xterm
-         VERSION=412
+         VERSION=414
           SOURCE=$MODULE-$VERSION.tgz
       SOURCE_URL=https://www.invisible-island.net/archives/xterm/
-      SOURCE_VFY=sha256:b48bc780c1cbc14f6d89269f7e593712af6095876960d650be28b55e5dad65a6
+      SOURCE_VFY=sha256:1c51b31fa05e07cc4d9f18d72b1ceb5cb7bebb6575118f99e6fe2539467ad2b4
    MODULE_PREFIX=${X11R7_PREFIX:-/usr}
         WEB_SITE=https://invisible-island.net/xterm
          ENTERED=20060124
-         UPDATED=20261014
+         UPDATED=20261209
            SHORT="The X terminal emulator"
 
 cat << EOF
