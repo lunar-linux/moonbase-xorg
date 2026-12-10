@@ -1,12 +1,12 @@
           MODULE=mesa-lib
-         VERSION=26.3.1
+         VERSION=26.3.2
           SOURCE=mesa-$VERSION.tar.xz
       SOURCE_URL=https://archive.mesa3d.org
-      SOURCE_VFY=sha256:4e4e438eac7b840a9383988cbb7c08dad8041da544b9319fc26d319fa7348961
+      SOURCE_VFY=sha256:a517285df253e605b5f5cb3ed600c2b2d44540e32ce46aa118d244bec89b103d
 SOURCE_DIRECTORY=$BUILD_DIRECTORY/mesa-$VERSION
         WEB_SITE=http://www.mesa3d.org
          ENTERED=20060215
-         UPDATED=20261123
+         UPDATED=20261210
            SHORT="Mesa 3D library"
 
 cat << EOF
