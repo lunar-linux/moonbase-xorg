@@ -1,0 +1,16 @@
+Make default_options const to match InputDriverRec.default_options.
+
+gcc 14 turns -Wincompatible-pointer-types into an error, so the char **
+initialiser fails to compile against current xorg-server.
+
+--- a/src/xf86Aiptek.c
++++ b/src/xf86Aiptek.c
+@@ -131,7 +131,7 @@
+ static InputDriverPtr aiptekDrv;
+ static int debug_level = INI_DEBUG_LEVEL;
+ 
+-static char *default_options[] =
++static const char *default_options[] =
+ {
+     "BaudRate",     "9600",
+     "StopBits",     "1",
