@@ -1,12 +1,12 @@
           MODULE=egl-x11
-         VERSION=1.0.5
+         VERSION=1.0.7
           SOURCE=$MODULE-$VERSION.tar.gz
  SOURCE_URL_FULL=https://github.com/NVIDIA/egl-x11/archive/refs/tags/v$VERSION.tar.gz
-      SOURCE_VFY=sha256:92e22178b3aba63be4cb2bf8953991bdf52ad3e5ec26212143b2df46d16e82d7
+      SOURCE_VFY=sha256:eea8a2ecac5fc6b4b45fef37680b6087a87ea9b8a6a3b43f31d81dc5e9ce46ea
         WEB_SITE=https://github.com/NVIDIA/egl-x11
             TYPE=meson
          ENTERED=20251122
-         UPDATED=20260313
+         UPDATED=20261214
            SHORT="provides egl gbm libraries"
 
 cat << EOF
