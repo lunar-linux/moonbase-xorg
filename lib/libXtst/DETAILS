@@ -1,13 +1,13 @@
-        MODULE=libXtst
-       VERSION=1.2.5
-        SOURCE=$MODULE-$VERSION.tar.xz
-    SOURCE_URL=$XORG_URL/individual/lib/
-    SOURCE_VFY=sha256:b50d4c25b97009a744706c1039c598f4d8e64910c9fde381994e1cae235d9242
- MODULE_PREFIX=${X11R7_PREFIX:-/usr}
-      WEB_SITE=https://www.x.org
-       ENTERED=20060120
-       UPDATED=20240803
-         SHORT="The X.Org testing resource extension library"
+       MODULE=libXtst
+      VERSION=1.2.6
+       SOURCE=$MODULE-$VERSION.tar.xz
+   SOURCE_URL=$XORG_URL/individual/lib/
+   SOURCE_VFY=sha256:f94f0b37c07d80d877f3eda2c2405cc7e62aa9842f6310354aa349e3d66a4fe5
+MODULE_PREFIX=${X11R7_PREFIX:-/usr}
+     WEB_SITE=https://www.x.org
+      ENTERED=20060120
+      UPDATED=20261214
+        SHORT="The X.Org testing resource extension library"
 
 cat << EOF
 libXtst provides access to the Record extension of the X protocol.
