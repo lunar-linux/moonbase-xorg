@@ -1,11 +1,11 @@
         MODULE=xorg-server
-       VERSION=21.1.26
+       VERSION=26.1.0
         SOURCE=$MODULE-$VERSION.tar.xz
     SOURCE_URL=$XORG_URL/individual/xserver/
-    SOURCE_VFY=sha256:c8609f9cdafde14de7ec7cb406dac9507add1d536df8d3c3e3d3d9c1cd864066
+    SOURCE_VFY=sha256:c6733ccc95bef576112c8df23ad76284352e339fefbdf60758376522db835f1c
       WEB_SITE=http://www.x.org
        ENTERED=20060120
-       UPDATED=20261110
+       UPDATED=20261216
          SHORT="The X.Org X11R7 server for the X Window System"
 
 cat << EOF
