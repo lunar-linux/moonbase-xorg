@@ -1,13 +1,13 @@
-          MODULE=libpciaccess
-         VERSION=0.19
-          SOURCE=$MODULE-$VERSION.tar.xz
-      SOURCE_URL=$XORG_URL/individual/lib/
-      SOURCE_VFY=sha256:3c55aa86c82e54a4e3109786f0463530d53b36b6d1cfd14616454f985dd2aa43
-   MODULE_PREFIX=${X11R7_PREFIX:-/usr}
-        WEB_SITE=https://www.x.org
-         ENTERED=20070828
-         UPDATED=20260316
-           SHORT="Access the PCI bus and devices"
+       MODULE=libpciaccess
+      VERSION=0.19.1
+       SOURCE=$MODULE-$VERSION.tar.xz
+   SOURCE_URL=$XORG_URL/individual/lib/
+   SOURCE_VFY=sha256:4fe577ca49bc019a6a7d2250ce17c1b9be50d8e3035959dd51f8c2cf900ebe49
+MODULE_PREFIX=${X11R7_PREFIX:-/usr}
+     WEB_SITE=https://www.x.org
+      ENTERED=20070828
+      UPDATED=20261216
+        SHORT="Access the PCI bus and devices"
 
 cat << EOF
 A library for access the PCI bus and devices for X.
