@@ -1,13 +1,12 @@
           MODULE=spirv-tools
-         VERSION=1.4.363.0
+         VERSION=1.4.370.0
           SOURCE=$MODULE-$VERSION.tar.gz
  SOURCE_URL_FULL=https://github.com/KhronosGroup/SPIRV-Tools/archive/vulkan-sdk-$VERSION/SPIRV-Tools-vulkan-sdk-$VERSION.tar.gz
-      SOURCE_VFY=sha256:e6c83a215538fbfd265ccf398d3877985055df1273dbed73912bd05307664688
+      SOURCE_VFY=sha256:0be17a836252c1337b9a9a77a77d3d9fcc7bf6f6c9b13b8c5106639b96a838a7
 SOURCE_DIRECTORY=$BUILD_DIRECTORY/SPIRV-Tools-vulkan-sdk-${VERSION}
         WEB_SITE=https://github.com/KhronosGroup/SPIRV-Tools/
          ENTERED=20200530
-         UPDATED=20261003
-        REPLACES=SPIRV-Tools
+         UPDATED=20261216
            SHORT="API and commands for processing SPIR-V modules"
 
 cat << EOF
