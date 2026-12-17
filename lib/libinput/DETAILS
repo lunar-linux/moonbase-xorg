@@ -1,11 +1,11 @@
           MODULE=libinput
-         VERSION=1.33.0
+         VERSION=1.33.1
           SOURCE=$MODULE-$VERSION.tar.bz2
       SOURCE_URL=https://gitlab.freedesktop.org/$MODULE/$MODULE/-/archive/$VERSION/
-      SOURCE_VFY=sha256:86e66f5410c3a1f8b7d476fe288784f6288ee43275445c9177a9d550939796ac
+      SOURCE_VFY=sha256:3e76b6840a74ad2392cf03bfa16ca21209ed555e1c50c7bc193821c9c209053b
         WEB_SITE=https://wiki.freedesktop.org/www/Software/libinput/
          ENTERED=20151211
-         UPDATED=20261215
+         UPDATED=20261217
            SHORT="Handles input devices for display servers and other applications"
 
 cat << EOF
