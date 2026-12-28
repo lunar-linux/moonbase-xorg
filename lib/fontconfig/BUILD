@@ -3,7 +3,11 @@ if [ -d /var/cache/fontconfig ]; then
   rm -f /var/cache/fontconfig/*
 fi &&
 
-OPTS+=" -D tests=disabled"
+OPTS+=" -D tests=disabled \
+        -D doc-pdf=disabled \
+        -D doc-txt=disabled \
+        -D doc-html=disabled \
+        -D tests-external-fonts=disabled "
 
 default_meson_build &&
 
